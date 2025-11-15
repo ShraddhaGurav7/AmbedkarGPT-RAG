@@ -1,0 +1,7 @@
+# Requirements for AmbedkarGPT Intern Task
+langchain>=0.0.300
+chromadb>=0.3.26
+sentence-transformers>=2.2.2
+transformers>=4.30.0
+torch>=1.13.0             # required by sentence-transformers (if you have CUDA, install a matching torch wheel)
+ollama>=0.0.11            # Python client for Ollama (if available). If missing, you may use the local Ollama binary.

@@ -1,0 +1,7 @@
+faiss.index
+chunks.txt
+__pycache__/
+.env
+HF_TOKEN
+*.token
+
